@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nump Diggers</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111827;
+      color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 { margin-bottom: 20px; }
+    button {
+      padding: 12px 18px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #facc15;
+      color: #111;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover { background: #eab308; }
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+      background: #1f2937;
+      padding: 12px 16px;
+      border-radius: 10px;
+      min-height: 40px;
+      text-align: center;
+    }
+    /* footer text */
+    .credit {
+      position: fixed;
+      bottom: 10px;
+      right: 14px;
+      font-size: 14px;
+      opacity: 0.7;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <h1>Numb Digger</h1>
+  <button id="btn">Click me</button>
+  <div id="result"></div>
+
+  <!-- bottom right credit -->
+  <div class="credit">- made by ohm</div>
+
+  <script>
+    const roasts = [
+      "Number 1 have down syndrome.",
+      "Number 2 still needs a calculator to add 1 + 1.",
+      "Number 3 still think that chocolate milk is from brown cows.",
+      "Number 4 is like a monkey.",
+      "Number 5 is fucking gay.",
+      "Number 6 stil goon to his ex.",
+      "Number 7 is normal."
+    ];
+
+    const btn = document.getElementById('btn');
+    const result = document.getElementById('result');
+
+    btn.addEventListener('click', () => {
+      const randomIndex = Math.floor(Math.random() * roasts.length);
+      result.textContent = roasts[randomIndex];
+    });
+  </script>
+</body>
+</html>
